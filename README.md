@@ -71,6 +71,7 @@ Software as a service: the vendor runs it for you.
 - [Chatra](https://chatra.com/) - Multichannel support platform with live chat, chatbots, email and social messaging.
 - [Comm100](https://www.comm100.com/) - Omnichannel customer service platform with live chat and AI automation.
 - [Crisp](https://crisp.chat/en/) - Multichannel messaging platform with a website chat widget, a shared inbox and an AI agent.
+- [FeedLog](https://feedlog.ai) - AI-powered customer support for SaaS teams, combining a website chat widget, knowledge base, shared inbox, and customer feedback workflows.
 - [Freshchat](https://www.freshworks.com/live-chat-software/) - Omnichannel messaging with live chat, chatbots and the Freddy AI agent, from Freshworks.
 - [Freshdesk](https://www.freshworks.com/freshdesk/) - Help desk with omnichannel ticketing, automated workflows and AI features, from Freshworks.
 - [Front](https://front.com/) - Customer service platform where support, sales and operations teams work on customer conversations together with AI agents.
